@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Fitness Tracker Pro</string>
+    <string name="welcome">Welcome to Fitness Tracker Pro</string>
+    <string name="get_started">Get Started</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="track_workout">Track Workout</string>
+    <string name="set_goal">Set Goal</string>
+    <string name="view_progress">View Progress</string>
+</resources>
